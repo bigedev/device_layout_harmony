@@ -1,0 +1,24 @@
+name: device_layout_harmony_example
+description: "Minimal demo for device_layout_harmony."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 发布口径的版本约束；本地开发靠 example/pubspec_overrides.yaml 指回同盘仓库。
+  device_layout: ^0.1.0
+  device_layout_harmony:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

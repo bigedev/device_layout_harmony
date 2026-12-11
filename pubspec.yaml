@@ -1,0 +1,38 @@
+name: device_layout_harmony
+description: "HarmonyOS and OpenHarmony window facts for device_layout: fold posture, window breakpoints, reserved regions and density over a platform channel."
+version: 0.1.0
+repository: https://github.com/bigedev/device_layout_harmony
+issue_tracker: https://github.com/bigedev/device_layout_harmony/issues
+# 不写 homepage：pana 从境外抓它，指向 atomgit 会判 unreachable。
+
+topics:
+  - layout
+  - harmony
+  - plugin
+  - foldable
+  - adaptive
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 发布用版本约束；本地开发靠 pubspec_overrides.yaml 指回 ../device_layout
+  # （该文件不入库、也不进发布包，核心包上架前不覆盖就解析不到 0.1.0）。
+  device_layout: ^0.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      ohos:
+        # 与 ohos/oh-package.json5 的 name 必须一致：GeneratedPluginRegistrant
+        # 用 pubspec 的 name 作为 import 路径。
+        package: device_layout_harmony
+        pluginClass: DeviceLayoutHarmonyPlugin

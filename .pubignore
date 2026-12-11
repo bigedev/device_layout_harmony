@@ -1,0 +1,37 @@
+# 注意：仓库里一旦有 .pubignore，pub 就不再读 .gitignore，
+# 所以下面第一段要和 .gitignore 保持一致。
+
+.dart_tool/
+pubspec.lock
+build/
+example/build/
+example/.dart_tool/
+
+# 原生工程产物与本地配置不进包；har 的构建骨架（ohos/）必须进包，
+# 否则使用方拿到的插件没有 ArkTS 侧实现。
+ohos/node_modules/
+ohos/oh_modules/
+ohos/local.properties
+ohos/.preview/
+ohos/build/
+ohos/.cxx/
+ohos/.test/
+ohos/BuildProfile.ets
+ohos/oh-package-lock.json5
+ohos/libs/
+ohos/har/
+
+example/
+tool/
+doc/
+
+# 中文文档不进包：pub 只认根目录的 README.md / CHANGELOG.md，
+# 多出一个 CHANGELOG.cn.md 会触发「请把它重命名为 CHANGELOG.md」的 warning。
+README.cn.md
+CHANGELOG.cn.md
+
+# 本机配置与杂项兜底（pub 打包的是 git 跟踪的文件）。
+local.properties
+*.log
+*.iml
+.DS_Store

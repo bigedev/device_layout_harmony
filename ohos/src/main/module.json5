@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "device_layout_harmony",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet",
+      "2in1"
+    ]
+  }
+}

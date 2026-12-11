@@ -1,0 +1,35 @@
+# Dart / Flutter
+.dart_tool/
+pubspec.lock
+build/
+# flutter pub get 每次都会重写的插件清单（example/ 下也有一份，按文件名匹配任意层级）
+.flutter-plugins-dependencies
+
+# 本地开发用的依赖覆盖（把已发布的 device_layout 指回同盘仓库），不入库
+pubspec_overrides.yaml
+
+# 本机杂项（macOS / IDE）
+.DS_Store
+*.iml
+.idea/
+
+# OHOS 插件工程产物与本地配置
+**/node_modules/
+**/oh_modules/
+**/local.properties
+**/.preview/
+**/.hvigor/
+**/.cxx/
+**/.test/
+**/BuildProfile.ets
+**/oh-package-lock.json5
+**/package.json
+**/package-lock.json
+**/src/main/resources/rawfile/flutter_assets/
+**/libs/**/libapp.so
+**/libs/**/libflutter.so
+**/libs/**/libvmservice_snapshot.so
+
+# 构建时由 flutter 工具写入的 har（oh-package.json5 里的 file:libs/flutter.har）
+ohos/libs/
+ohos/har/

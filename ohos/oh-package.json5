@@ -1,0 +1,13 @@
+{
+  // 必须与 pubspec.yaml 的 name 一致（工具生成的 GeneratedPluginRegistrant 用它作为 import 路径）
+  "name": "device_layout_harmony",
+  // 与 pubspec.yaml 的 version 保持一致（未发布到 ohpm，仅本地 file 依赖）
+  "version": "0.1.0",
+  "description": "鸿蒙窗口事实通道：折叠姿态、窗口断点、保留区与显示密度",
+  "main": "index.ets",
+  "author": "eltoro",
+  "license": "MIT",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:libs/flutter.har"
+  }
+}
